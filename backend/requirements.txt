@@ -1,0 +1,10 @@
+Django>=5.1,<5.2
+djangorestframework>=3.15,<3.16
+django-filter>=24.3,<25
+django-cors-headers>=4.4,<5
+dj-database-url>=2.2,<3
+psycopg[binary]>=3.2,<4
+celery>=5.4,<6
+redis>=5.0,<6
+openai>=1.55,<2
+python-dotenv>=1.0,<2
