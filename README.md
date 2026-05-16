@@ -47,7 +47,7 @@ For local host access, Postgres is exposed on `localhost:5433` and Redis on `loc
 ```bash
 cp .env.example .env
 # Add OPENAI_API_KEY to .env when available.
-docker compose up --build
+docker compose up --build -d
 docker compose exec backend python manage.py migrate
 docker compose exec backend python manage.py seed_venues
 ```
